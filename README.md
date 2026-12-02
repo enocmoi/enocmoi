@@ -1,7 +1,5 @@
 # Enola Guerard
 
-AI Engineer based in France, working on LLM applications and recommender systems.
-
 I graduated from ISEN Brest with a Computer Science engineering degree, specialized in artificial intelligence.
 Currently an AI Engineer :) 
 
